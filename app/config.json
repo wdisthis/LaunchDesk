@@ -1,0 +1,62 @@
+{
+  "groups": [
+    {
+      "name": "Work",
+      "apps": [
+        {
+          "name": "VS Code",
+          "path": "code",
+          "icon": "📝"
+        },
+        {
+          "name": "Chrome",
+          "path": "chrome",
+          "icon": "🌐"
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "apps": [
+        {
+          "name": "Steam",
+          "path": "steam",
+          "icon": "🎮"
+        },
+        {
+          "name": "Epic Game",
+          "path": "D:\\Program\\Epic Games\\Launcher\\Portal\\Binaries\\Win64\\EpicGamesLauncher.exe",
+          "icon": "🕹"
+        }
+      ]
+    },
+    {
+      "name": "AI Tools",
+      "apps": [
+        {
+          "name": "Antigravity",
+          "path": "antigravity",
+          "icon": "🚀"
+        }
+      ]
+    },
+    {
+      "name": "Data Science Statistics",
+      "apps": [
+        {
+          "name": "rStudio",
+          "path": "C:\\Program Files\\RStudio\\rstudio.exe",
+          "icon": "📊"
+        }
+      ]
+    }
+  ],
+  "theme": {
+    "bg": "#0f172a",
+    "sidebar": "#1e293b",
+    "card": "#334155",
+    "accent": "#38bdf8",
+    "text": "#f8fafc",
+    "secondary_text": "#94a3b8"
+  }
+}
